@@ -25,7 +25,15 @@ sudo apt-get install git
 最好的选择是使用Git for Windows（也叫做msysGit），[点此下载](https://git-scm.com/download/win)。
 
 在安装的时候根据需要选择只使用Git Bash（不加入Path），或者Use Git from Windows CMD（把git加入Path），或者Use Git and Unix tools from Windows CMD（把git和其他unix命令加入Path）。
+
 之后选择checkout as-is, commit Unix-style line endings（请**绝对不要**使用checkout windows style），这一项主要用于处理windows上和unix平台上的换行符差异。
 
 **For Windows 10 Users**
 如果你平时使用的环境是Bash on Windows，在bash中可以直接使用apt-get安装。
+
+## 图形界面工具
+完全不推荐Github的客户端。
+
+推荐在Windows和Mac平台上的SourceTree。Linux用户请自求多福。
+
+请不要完全依赖git图形界面工具，你需要熟练掌握git命令行用法才能对git本身有足够的了解，并完成一些复杂的高级功能。
